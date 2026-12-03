@@ -271,6 +271,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0203-remove-linked-list-elements](https://github.com/RajaSharma1820/Leet_code/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0206-reverse-linked-list) |
 | [0342-power-of-four](https://github.com/RajaSharma1820/Leet_code/tree/master/0342-power-of-four) |
 ## Linked List
@@ -279,6 +280,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/RajaSharma1820/Leet_code/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/RajaSharma1820/Leet_code/tree/master/0160-intersection-of-two-linked-lists) |
+| [0203-remove-linked-list-elements](https://github.com/RajaSharma1820/Leet_code/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0237-delete-node-in-a-linked-list) |
 | [0707-design-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0707-design-linked-list) |
