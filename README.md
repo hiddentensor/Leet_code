@@ -112,6 +112,7 @@
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/RajaSharma1820/Leet_code/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2409-count-days-spent-together](https://github.com/RajaSharma1820/Leet_code/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/RajaSharma1820/Leet_code/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3884-first-matching-character-from-both-ends](https://github.com/RajaSharma1820/Leet_code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -173,6 +174,7 @@
 | [0633-sum-of-square-numbers](https://github.com/RajaSharma1820/Leet_code/tree/master/0633-sum-of-square-numbers) |
 | [0876-middle-of-the-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/1721-swapping-nodes-in-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/RajaSharma1820/Leet_code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
