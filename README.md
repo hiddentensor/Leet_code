@@ -169,6 +169,7 @@
 | [0141-linked-list-cycle](https://github.com/RajaSharma1820/Leet_code/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/RajaSharma1820/Leet_code/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/RajaSharma1820/Leet_code/tree/master/0189-rotate-array) |
+| [0234-palindrome-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0234-palindrome-linked-list) |
 | [0633-sum-of-square-numbers](https://github.com/RajaSharma1820/Leet_code/tree/master/0633-sum-of-square-numbers) |
 | [0876-middle-of-the-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/1721-swapping-nodes-in-a-linked-list) |
@@ -176,6 +177,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/RajaSharma1820/Leet_code/tree/master/0042-trapping-rain-water) |
+| [0234-palindrome-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0234-palindrome-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/RajaSharma1820/Leet_code/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Stack
 |  |
@@ -273,6 +275,7 @@
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/RajaSharma1820/Leet_code/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0234-palindrome-linked-list) |
 | [0342-power-of-four](https://github.com/RajaSharma1820/Leet_code/tree/master/0342-power-of-four) |
 ## Linked List
 |  |
@@ -282,6 +285,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/RajaSharma1820/Leet_code/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/RajaSharma1820/Leet_code/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0237-delete-node-in-a-linked-list) |
 | [0707-design-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0876-middle-of-the-linked-list) |
