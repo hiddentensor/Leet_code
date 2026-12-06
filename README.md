@@ -322,4 +322,8 @@
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/RajaSharma1820/Leet_code/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Database
+|  |
+| ------- |
+| [0627-swap-sex-of-employees](https://github.com/RajaSharma1820/Leet_code/tree/master/0627-swap-sex-of-employees) |
 <!---LeetCode Topics End-->
