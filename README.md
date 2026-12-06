@@ -325,5 +325,6 @@
 ## Database
 |  |
 | ------- |
+| [0182-duplicate-emails](https://github.com/RajaSharma1820/Leet_code/tree/master/0182-duplicate-emails) |
 | [0627-swap-sex-of-employees](https://github.com/RajaSharma1820/Leet_code/tree/master/0627-swap-sex-of-employees) |
 <!---LeetCode Topics End-->
