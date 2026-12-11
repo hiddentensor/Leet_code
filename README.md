@@ -113,6 +113,7 @@
 | [2409-count-days-spent-together](https://github.com/RajaSharma1820/Leet_code/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/RajaSharma1820/Leet_code/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3884-first-matching-character-from-both-ends](https://github.com/RajaSharma1820/Leet_code/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/RajaSharma1820/Leet_code/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -175,6 +176,7 @@
 | [0876-middle-of-the-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/RajaSharma1820/Leet_code/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/RajaSharma1820/Leet_code/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/RajaSharma1820/Leet_code/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
